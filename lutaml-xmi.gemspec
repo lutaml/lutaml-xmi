@@ -1,8 +1,10 @@
 # -*- encoding: utf-8 -*-
 
+require_relative "lib/lutaml/xmi/version"
+
 Gem::Specification.new do |s|
   s.name        = "lutaml-xmi"
-  s.version     = "1.0.0"
+  s.version     = Lutaml::Xmi::VERSION
   s.authors       = ["Ribose Inc."]
   s.email         = ["open.source@ribose.com"]
 
