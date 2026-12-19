@@ -20,5 +20,5 @@ Gem::Specification.new do |s|
   s.require_paths = ["lib"]
   s.required_ruby_version = Gem::Requirement.new(">= 2.7.0")
 
-  s.add_dependency "lutaml", "> 0.7.7"
+  s.add_dependency "lutaml", ">= 0.12.20"
 end
